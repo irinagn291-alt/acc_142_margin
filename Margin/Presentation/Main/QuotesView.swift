@@ -48,6 +48,8 @@ struct QuotesView: View {
     }
 }
 
+#if DEBUG
 #Preview {
     QuotesView(dependencies: AppDependencies.previewInstance())
 }
+#endif

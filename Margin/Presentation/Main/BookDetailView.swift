@@ -172,9 +172,10 @@ struct BookDetailView: View {
     }
 }
 
+#if DEBUG
 #Preview {
-    let dependencies = AppDependencies.previewInstance()
-    return NavigationStack {
-        BookDetailView(bookID: UUID(), dependencies: dependencies)
+    NavigationStack {
+        BookDetailView(bookID: UUID(), dependencies: AppDependencies.previewInstance())
     }
 }
+#endif

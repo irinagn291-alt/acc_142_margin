@@ -129,6 +129,8 @@ enum AppearanceOption: String, CaseIterable {
     }
 }
 
+#if DEBUG
 #Preview {
     SettingsView(dependencies: AppDependencies.previewInstance())
 }
+#endif

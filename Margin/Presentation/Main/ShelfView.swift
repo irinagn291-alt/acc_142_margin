@@ -87,6 +87,8 @@ struct ShelfView: View {
     }
 }
 
+#if DEBUG
 #Preview {
     ShelfView(dependencies: AppDependencies.previewInstance())
 }
+#endif

@@ -198,6 +198,8 @@ private struct YearSpineCollage: View {
     }
 }
 
+#if DEBUG
 #Preview {
     DashboardView(dependencies: AppDependencies.previewInstance())
 }
+#endif

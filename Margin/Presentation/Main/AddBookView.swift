@@ -204,6 +204,7 @@ private struct LabeledField: View {
     }
 }
 
+#if DEBUG
 #Preview {
     AddBookView(
         shelf: ShelfViewModel(
@@ -214,3 +215,4 @@ private struct LabeledField: View {
         searchBooksUseCase: SearchBooksUseCase(searchService: OpenLibraryBookSearchService())
     )
 }
+#endif

@@ -195,9 +195,11 @@ private struct MarginTextField: View {
     }
 }
 
+#if DEBUG
 #Preview {
     OnboardingView(viewModel: OnboardingViewModel(
         addBookUseCase: AddBookUseCase(bookRepository: PreviewBookRepository()),
         onFinished: {}
     ))
 }
+#endif
